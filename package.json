@@ -4,8 +4,8 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node backend/index.js",
-    "dev": "nodemon backend/index.js"
+    "start": "node init && node backend/index.js",
+    "dev": "node init && nodemon backend/index.js"
   },
   "keywords": [],
   "author": "",
